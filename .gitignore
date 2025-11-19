@@ -1,0 +1,27 @@
+# Compiled binaries
+c/statistics
+ocaml/statistics
+
+# C object files
+*.o
+
+# OCaml compiled files
+*.cmi
+*.cmx
+*.cmo
+*.cma
+*.cmxa
+*.cmxs
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# macOS
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
